@@ -1,0 +1,19 @@
+[mgr]
+ratio = [1, 5, 7]
+sort_dir_first = true
+linemode = "size"
+show_symlink = true
+
+[opener]
+edit = [
+  { run = "nvim %s", block = true, for = "unix" },
+]
+open = [
+  { run = "Zed.exe %s", orphan = true, for = "unix" },
+]
+
+[open]
+prepend_rules = [
+  { url = "*", use = ["edit", "open"] },
+]
+

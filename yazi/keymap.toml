@@ -1,0 +1,4 @@
+[[mgr.prepend_keymap]]
+on = "z"
+run = "shell 'ouch compress %s .zip' --interactive --cursor=17"
+desc = "Zip selected with ouch"
